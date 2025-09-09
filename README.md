@@ -1,5 +1,7 @@
-# Vinola
-We are looking for AI/ML engineers
+# Lifesight Careers
+
+Jobs at Lifesight
+
 About Us
 Lifesight is a fast-growing SaaS company focused on helping businesses leverage data & AI to improve customer acquisition and retention. We have a team of 130 serving 300+ customers across 5 offices in the US, Singapore, India, Australia, and the UK.
 Our mission is to make it easy for non-technical marketers to leverage advanced data activation and marketing measurement tools that are powered by AI, to improve their performance and achieve their KPIs. Our product is being adopted rapidly globally and we need the best people
